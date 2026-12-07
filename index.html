@@ -2688,26 +2688,21 @@
                   required="" rows="4"></textarea>
               </div>
               <div>
-                <label class="block font-label-code text-xs uppercase text-secondary mb-2">&gt; BUDGET
-                  ALLOCATION</label>
-                <div class="grid grid-cols-3 gap-2 font-label-mono-sm text-xs text-center"
-                  id="project-budget-group">
-                  <label
-                    class="p-3 bg-black/50 border border-white/10 cursor-pointer hover:border-primary transition-colors">
-                    <input class="hidden peer" name="project-budget" type="radio" value="$25K — $50K">
-                    <span class="block peer-checked:text-primary peer-checked:font-bold">$25K — $50K</span>
-                  </label>
-                  <label
-                    class="p-3 bg-black/50 border border-white/10 cursor-pointer hover:border-primary transition-colors">
-                    <input checked="" class="hidden peer" name="project-budget" type="radio"
-                      value="$50K — $150K">
-                    <span class="block peer-checked:text-primary peer-checked:font-bold">$50K — $150K</span>
-                  </label>
-                  <label
-                    class="p-3 bg-black/50 border border-white/10 cursor-pointer hover:border-primary transition-colors">
-                    <input class="hidden peer" name="project-budget" type="radio" value="$150K+ SCALE">
-                    <span class="block peer-checked:text-primary peer-checked:font-bold">$150K+ SCALE</span>
-                  </label>
+                <label class="flex items-center justify-between font-label-code text-xs uppercase text-secondary mb-1.5" for="project-budget">&gt; ESTIMATED BUDGET
+                  <span class="font-label-mono-sm text-[10px] font-normal text-primary normal-case">Flexible &bull; No obligation</span>
+                </label>
+                <div class="relative">
+                  <select
+                    class="w-full appearance-none bg-[#08080a] border border-white/15 hover:border-[#ff6900]/60 focus:border-[#ff6900] focus:outline-none p-3 pr-10 text-white font-body-md text-sm transition-colors cursor-pointer"
+                    id="project-budget" name="project-budget">
+                    <option class="bg-[#0c0c0f] text-white" value="Under $500">Under $500</option>
+                    <option class="bg-[#0c0c0f] text-white" value="$500 – $1,000">$500 – $1,000</option>
+                    <option class="bg-[#0c0c0f] text-white" value="$1,000 – $3,000">$1,000 – $3,000</option>
+                    <option class="bg-[#0c0c0f] text-white" value="$3,000 – $5,000">$3,000 – $5,000</option>
+                    <option class="bg-[#0c0c0f] text-white" value="$5,000+">$5,000+</option>
+                    <option class="bg-[#0c0c0f] text-white" selected="" value="Not Sure Yet">Not Sure Yet</option>
+                  </select>
+                  <span class="material-symbols-outlined pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-[#ff6900] text-xl">expand_more</span>
                 </div>
               </div>
               <button
@@ -3151,8 +3146,8 @@
         checkedDomains.push(cb.value);
       });
 
-      const checkedBudget = document.querySelector('input[name="project-budget"]:checked');
-      const budgetVal = checkedBudget ? checkedBudget.value : '$50K — $150K';
+      const budgetSelect = document.getElementById('project-budget');
+      const budgetVal = budgetSelect && budgetSelect.value ? budgetSelect.value : 'Not Sure Yet';
 
       // UI Loading state
       submitBtn.disabled = true;

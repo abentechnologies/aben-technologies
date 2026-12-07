@@ -1030,52 +1030,25 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg pt-space-xs">
                   <!-- Budget -->
                   <div class="flex flex-col gap-space-xs">
-                    <label class="font-label-code text-label-code text-on-surface uppercase font-bold">
-                      Estimated Budget
+                    <label class="font-label-code text-label-code text-on-surface uppercase font-bold flex items-center justify-between" for="estimatedBudget">
+                      <span>Estimated Budget</span>
+                      <span class="font-label-mono-sm text-[10px] font-normal text-primary normal-case">Flexible &bull; No obligation</span>
                     </label>
-                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-space-xs pt-space-xs">
-                      <label class="cursor-pointer">
-                        <input class="hidden peer" name="budget" type="radio" value="Under $1,000" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          &lt; $1,000
-                        </div>
-                      </label>
-                      <label class="cursor-pointer">
-                        <input class="hidden peer" name="budget" type="radio" value="$1,000–$5,000" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          $1k – $5k
-                        </div>
-                      </label>
-                      <label class="cursor-pointer">
-                        <input class="hidden peer" name="budget" type="radio" value="$5,000–$10,000" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          $5k – $10k
-                        </div>
-                      </label>
-                      <label class="cursor-pointer">
-                        <input checked="" class="hidden peer" name="budget" type="radio" value="$10,000–$25,000" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          $10k – $25k
-                        </div>
-                      </label>
-                      <label class="cursor-pointer">
-                        <input class="hidden peer" name="budget" type="radio" value="$25,000+" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          $25,000+
-                        </div>
-                      </label>
-                      <label class="cursor-pointer">
-                        <input class="hidden peer" name="budget" type="radio" value="Not sure yet" />
-                        <div
-                          class="p-space-sm bg-[#1a1a1a]/85 border border-white/5 text-on-surface-variant font-label-code text-label-code text-center peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container peer-checked:font-bold hover:bg-surface-container-high transition-all">
-                          Not sure yet
-                        </div>
-                      </label>
+                    <p class="font-body-md text-xs text-on-surface-variant">
+                      Choose a rough comfort range, or keep "Not Sure Yet" selected — we'll help scope it together.
+                    </p>
+                    <div class="relative pt-space-xs">
+                      <select
+                        class="w-full appearance-none bg-[#121215] border border-white/15 hover:border-[#ff6900]/60 focus:border-[#ff6900] focus:ring-1 focus:ring-[#ff6900]/40 focus:outline-none px-space-md py-3 pr-10 font-body-md text-sm text-white transition-all cursor-pointer rounded-none"
+                        id="estimatedBudget" name="budget">
+                        <option class="bg-[#121215] text-white" value="Under $500">Under $500</option>
+                        <option class="bg-[#121215] text-white" value="$500 – $1,000">$500 – $1,000</option>
+                        <option class="bg-[#121215] text-white" value="$1,000 – $3,000">$1,000 – $3,000</option>
+                        <option class="bg-[#121215] text-white" value="$3,000 – $5,000">$3,000 – $5,000</option>
+                        <option class="bg-[#121215] text-white" value="$5,000+">$5,000+</option>
+                        <option class="bg-[#121215] text-white" selected="" value="Not Sure Yet">Not Sure Yet</option>
+                      </select>
+                      <span class="material-symbols-outlined pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 pt-1 text-[#ff6900] text-xl">expand_more</span>
                     </div>
                   </div>
                   <!-- Timeline -->
@@ -1477,9 +1450,9 @@
         checkedServices.push(cb.value);
       });
 
-      // Collect checked budget
-      const checkedBudget = document.querySelector('input[name="budget"]:checked');
-      const budgetValue = checkedBudget ? checkedBudget.value : 'Not specified';
+      // Collect selected budget
+      const budgetSelect = document.getElementById('estimatedBudget');
+      const budgetValue = budgetSelect && budgetSelect.value ? budgetSelect.value : 'Not Sure Yet';
 
       // Collect checked timeline
       const checkedTimeline = document.querySelector('input[name="timeline"]:checked');
