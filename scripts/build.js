@@ -17,6 +17,7 @@ const htmlFiles = [
   'about.html',
   'contact.html',
   'services.html',
+  'service-detail.html',
   'work.html',
   '404.html'
 ];
@@ -134,6 +135,7 @@ console.log('  ✓ dist/index.html verified');
 console.log('  ✓ dist/about.html verified');
 console.log('  ✓ dist/contact.html verified');
 console.log('  ✓ dist/services.html verified');
+console.log('  ✓ dist/service-detail.html verified');
 console.log('  ✓ dist/work.html verified');
 console.log('  ✓ dist/404.html verified');
 console.log('  ✓ dist/google221afec29cd589d7.htm verified');

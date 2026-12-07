@@ -251,6 +251,96 @@ h1, h2, h3, .display-heading {
   border-color: #ff6900;
 }
 
+/* Pricing & Action Buttons */
+.price-box {
+  background: linear-gradient(135deg, rgba(255, 105, 0, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  transition: border-color 0.35s ease, background 0.35s ease;
+}
+
+.service-card:hover .price-box {
+  border-color: rgba(255, 105, 0, 0.4);
+  background: linear-gradient(135deg, rgba(255, 105, 0, 0.14) 0%, rgba(255, 255, 255, 0.03) 100%);
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.cta-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #26262e;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #e5e5e5;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  text-align: center;
+}
+
+.cta-btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.cta-btn-quote {
+  grid-column: span 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.72rem 1rem;
+  border: 1px solid #ff6900;
+  border-radius: 8px;
+  background: #ff6900;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #050505;
+  text-decoration: none;
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 6px 18px -6px rgba(255, 105, 0, 0.45);
+}
+
+.cta-btn-quote:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #050505;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -6px rgba(255, 255, 255, 0.25);
+}
+
+.cta-btn-quote .material-symbols-outlined {
+  font-size: 15px;
+  transition: transform 0.25s ease;
+}
+
+.cta-btn-quote:hover .material-symbols-outlined {
+  transform: translateX(3px);
+}
+
 .service-visual {
   width: 100%;
   height: 220px;
@@ -498,13 +588,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">WEB_APP</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Website &amp; Web Application Development</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             High-performance reactive frontends, headless architectures, microservices.
           </p>
-          <a class="explore-btn" href="contact.html?service=Website%20%26%20Web%20Application%20Development">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>199
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=website-web-application-development">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Website%20%26%20Web%20Application%20Development">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -553,13 +660,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">MOB_ECO</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">iOS &amp; Android Mobile Applications</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Cross-platform and native ecosystems with instantaneous runtime response.
           </p>
-          <a class="explore-btn" href="contact.html?service=iOS%20%26%20Android%20Mobile%20Applications">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>499
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=ios-android-mobile-applications">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=iOS%20%26%20Android%20Mobile%20Applications">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -597,13 +721,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">SAAS_PAAS</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">SaaS &amp; PaaS Development</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Multi-tenant platforms, automated subscription pipelines, secure API gateways.
           </p>
-          <a class="explore-btn" href="contact.html?service=SaaS%20%26%20PaaS%20Development">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>999
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=saas-paas-development">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=SaaS%20%26%20PaaS%20Development">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -641,13 +782,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">AI_BOTS</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">AI Chatbots</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Trained conversational agents integrated directly into customer workflows.
           </p>
-          <a class="explore-btn" href="contact.html?service=AI%20Chatbots">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>149
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=ai-chatbots">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=AI%20Chatbots">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -690,13 +848,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">AI_AUTO</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">AI Automation</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Autonomous data pipelines, document comprehension, automated CRM operations.
           </p>
-          <a class="explore-btn" href="contact.html?service=AI%20Automation">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>199
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=ai-automation">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=AI%20Automation">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -730,13 +905,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">CUSTOM_ENG</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Custom Software Development</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Tailored enterprise computational tools and proprietary backend engines.
           </p>
-          <a class="explore-btn" href="contact.html?service=Custom%20Software%20Development">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>499
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=custom-software-development">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Custom%20Software%20Development">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -786,13 +978,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">META_ADS</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Meta Advertising</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Algorithmic audience profiling, dynamic creative tests, conversion funnel engineering.
           </p>
-          <a class="explore-btn" href="contact.html?service=Meta%20Advertising">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>99<span class="text-xs sm:text-sm font-medium text-[#888] font-body-md">/month</span>
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=meta-advertising">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Meta%20Advertising">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -840,13 +1049,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">GOOG_ADS</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Google Advertising</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             High-intent search capture, Performance Max scaling, ROI data telemetry.
           </p>
-          <a class="explore-btn" href="contact.html?service=Google%20Advertising">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>99<span class="text-xs sm:text-sm font-medium text-[#888] font-body-md">/month</span>
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=google-advertising">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Google%20Advertising">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -885,13 +1111,30 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">MAINT_OPS</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Website Maintenance &amp; Support</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Continuous website monitoring, security updates, performance optimization, bug fixes, and technical support.
           </p>
-          <a class="explore-btn" href="contact.html?service=Website%20Maintenance%20%26%20Support">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>49<span class="text-xs sm:text-sm font-medium text-[#888] font-body-md">/month</span>
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=website-maintenance">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Website%20Maintenance%20%26%20Support">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -937,16 +1180,46 @@ h1, h2, h3, .display-heading {
             <span class="font-label-mono-sm text-[10px] text-[#444] tracking-widest uppercase">SEO_GROWTH</span>
           </div>
           <h3 class="font-headline-md text-xl text-white uppercase font-bold mb-2">Search Engine Optimization (SEO)</h3>
-          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-6 flex-1">
+          <p class="font-body-md text-sm text-[#888] leading-relaxed mb-5 flex-1">
             Technical SEO, keyword strategy, on-page optimization, and organic search growth.
           </p>
-          <a class="explore-btn" href="contact.html?service=Search%20Engine%20Optimization%20(SEO)">
-            <span class="font-label-code">Explore Service</span>
-            <span class="material-symbols-outlined">arrow_forward</span>
-          </a>
+          <div class="price-box">
+            <div>
+              <span class="block font-label-mono-sm text-[10px] uppercase tracking-[0.16em] text-[#999] mb-0.5">Starting At</span>
+              <div class="font-headline-md text-2xl sm:text-[26px] font-black text-white leading-none tracking-tight">
+                <span class="text-[#ff6900]">$</span>149<span class="text-xs sm:text-sm font-medium text-[#888] font-body-md">/month</span>
+              </div>
+            </div>
+            <span class="font-label-mono-sm text-[10px] uppercase tracking-wider text-[#ff6900] bg-[#ff6900]/10 border border-[#ff6900]/25 px-2.5 py-1 rounded-full">USD</span>
+          </div>
+          <div class="cta-grid">
+            <a class="cta-btn-secondary" href="service-detail.html?service=seo-services">
+              <span>View Details</span>
+            </a>
+            <a class="cta-btn-secondary" href="contact.html#project-inquiry">
+              <span>Get Started</span>
+            </a>
+            <a class="cta-btn-quote" href="contact.html?service=Search%20Engine%20Optimization%20(SEO)">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
         </div>
       </div>
 
+    </div>
+
+    <!-- Transparent Starting Price Note -->
+    <div class="mt-8 p-4 sm:p-5 rounded-xl bg-[#0a0a0c] border border-[#1a1a1f] flex flex-col sm:flex-row sm:items-center justify-between gap-3 reveal-up">
+      <div class="flex items-center gap-3">
+        <span class="w-2 h-2 rounded-full bg-[#ff6900] shrink-0"></span>
+        <p class="font-body-md text-xs sm:text-sm text-[#b0afb2]">
+          <strong class="text-white">Transparent Starting Estimates:</strong> Final pricing depends on project requirements and scope.
+        </p>
+      </div>
+      <a href="contact.html#project-inquiry" class="font-label-mono-sm text-[11px] uppercase tracking-wider text-[#ff6900] hover:text-white transition-colors shrink-0">
+        Request Custom Proposal →
+      </a>
     </div>
   </div>
 

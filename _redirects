@@ -1,5 +1,6 @@
-/            /index.html       200
-/about       /about.html       200
-/services    /services.html    200
-/work        /work.html        200
-/contact     /contact.html     200
+/            /index.html            200
+/about       /about.html            200
+/services    /services.html         200
+/service-detail /service-detail.html 200
+/work        /work.html             200
+/contact     /contact.html          200

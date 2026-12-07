@@ -1608,27 +1608,56 @@
             const urlParams = new URLSearchParams(window.location.search);
             const serviceParam = urlParams.get('service');
             if (serviceParam) {
-              const decoded = decodeURIComponent(serviceParam);
-              // Find matching checkbox by value (exact or partial match)
+              let decoded = serviceParam.trim();
+              try {
+                decoded = decodeURIComponent(decoded);
+              } catch (_) {}
+
+              const aliasMap = {
+                'website maintenance': 'Website Maintenance & Support',
+                'seo services': 'Search Engine Optimization (SEO)',
+                'website-web-application-development': 'Website & Web Application Development',
+                'ios-android-mobile-applications': 'iOS & Android Mobile Applications',
+                'saas-paas-development': 'SaaS & PaaS Development',
+                'ai-chatbots': 'AI Chatbots',
+                'ai-automation': 'AI Automation',
+                'custom-software-development': 'Custom Software Development',
+                'meta-advertising': 'Meta Advertising',
+                'google-advertising': 'Google Advertising',
+                'website-maintenance': 'Website Maintenance & Support',
+                'seo-services': 'Search Engine Optimization (SEO)'
+              };
+
+              const normalizedTarget = (aliasMap[decoded.toLowerCase()] || decoded).toLowerCase();
               const checkboxes = document.querySelectorAll('#servicesGroup input[type="checkbox"]');
               let matched = false;
+              let matchedName = '';
+
               checkboxes.forEach(function (cb) {
-                // Decode HTML entities in the value for comparison
-                const cbVal = cb.value.replace(/&amp;/g, '&');
-                if (cbVal === decoded || cbVal.toLowerCase() === decoded.toLowerCase()) {
+                const cbVal = cb.value.replace(/&amp;/g, '&').trim();
+                const cbLower = cbVal.toLowerCase();
+                if (
+                  cbLower === normalizedTarget ||
+                  cbLower.includes(normalizedTarget) ||
+                  normalizedTarget.includes(cbLower)
+                ) {
                   cb.checked = true;
                   matched = true;
+                  matchedName = cbVal;
                 }
               });
 
-              // If service was pre-selected, scroll to the form section
+              // If service was pre-selected, scroll to the form section & notify user
               if (matched) {
+                if (typeof showToast === 'function' && matchedName) {
+                  showToast('Selected service: ' + matchedName);
+                }
                 setTimeout(function () {
                   const formSection = document.getElementById('project-inquiry');
                   if (formSection) {
                     formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
                   }
-                }, 600);
+                }, 400);
               }
             }
           })();

@@ -12,6 +12,9 @@
 /services
   Content-Type: text/html; charset=utf-8
 
+/service-detail
+  Content-Type: text/html; charset=utf-8
+
 /work
   Content-Type: text/html; charset=utf-8
 

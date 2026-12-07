@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
+<title>Service Details | ABEN Technologies</title>
+<meta name="description" content="Detailed specifications, deliverables, and transparent starting pricing for ABEN Technologies engineering and digital growth services.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://web.abentechnologies.workers.dev/service-detail">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://web.abentechnologies.workers.dev/service-detail">
+<meta property="og:site_name" content="ABEN Technologies">
+<meta property="og:title" content="Service Details | ABEN Technologies">
+<meta property="og:description" content="Detailed specifications, deliverables, and transparent starting pricing for ABEN Technologies engineering and digital growth services.">
+<meta property="og:image" content="https://web.abentechnologies.workers.dev/assets/images/abd_pic.png">
+
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary-container": "#ff6500",
+          "primary-orange": "#ff6900",
+          "primary": "#ffb596",
+          "secondary": "#c6c6c7",
+          "background": "#050505",
+          "surface": "#0a0a0c",
+          "on-surface": "#e5e2e1"
+        },
+        fontFamily: {
+          'display-xl': ['"Clash Display"', 'Unbounded', '"Space Grotesk"', 'sans-serif'],
+          'headline-lg': ['"Clash Display"', 'Unbounded', '"Space Grotesk"', 'sans-serif'],
+          'headline-md': ['"Clash Display"', 'Unbounded', '"Space Grotesk"', 'sans-serif'],
+          'title-lg': ['"Clash Display"', '"Space Grotesk"', 'sans-serif'],
+          'body-lg': ['"Space Grotesk"', 'sans-serif'],
+          'body-md': ['"Space Grotesk"', 'sans-serif'],
+          'label-code': ['"Space Mono"', 'monospace'],
+          'label-mono-sm': ['"Space Mono"', 'monospace']
+        }
+      }
+    }
+  };
+</script>
+<style>
+  :root {
+    --font-display: 'Clash Display', 'Unbounded', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Space Mono', monospace;
+  }
+  .font-display-xl, .font-headline-lg, .font-headline-md, h1, h2, h3 {
+    font-family: var(--font-display) !important;
+    letter-spacing: -0.03em;
+  }
+  body, p { font-family: var(--font-body); }
+  .font-label-mono-sm, .font-label-code { font-family: var(--font-mono); }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #e5e2e1;
+    overflow-x: hidden;
+  }
+</style>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#050505] font-body-md text-on-surface antialiased min-h-screen flex flex-col selection:bg-[#ff6900] selection:text-black">
+
+<!-- ============================================================ -->
+<!-- MINIMAL TOP NAVIGATION (MATCHING ABEN SYSTEM)                -->
+<!-- ============================================================ -->
+<header class="fixed top-0 left-0 right-0 z-40 px-6 sm:px-10 py-6 flex items-center justify-between pointer-events-none transform transition-all duration-700 ease-out translate-y-0 opacity-100" id="main-nav">
+  <a class="pointer-events-auto px-5 py-2.5 rounded-full bg-white/[0.08] hover:bg-white/[0.14] border border-white/15 backdrop-blur-xl flex items-center gap-2.5 transition-all shadow-[0_8px_32px_rgba(0,0,0,0.5)] group" href="index.html">
+    <span class="w-2 h-2 rounded-full bg-[#ff6900] group-hover:scale-125 transition-transform"></span>
+    <span class="font-display-xl font-black text-white text-base tracking-wider uppercase">ABEN</span>
+  </a>
+  <button aria-label="Toggle Navigation Menu" class="pointer-events-auto w-11 h-11 rounded-full bg-white/[0.08] hover:bg-white/[0.16] border border-white/15 backdrop-blur-xl flex flex-col items-center justify-center gap-1.5 transition-all shadow-[0_8px_32px_rgba(0,0,0,0.5)] group" onclick="const m = document.getElementById('quick-nav-modal'); m.classList.toggle('hidden');">
+    <span class="w-4 h-[2px] bg-white/90 group-hover:w-5 transition-all"></span>
+    <span class="w-4 h-[2px] bg-white/90 group-hover:w-3 transition-all"></span>
+  </button>
+  <a class="pointer-events-auto px-6 py-2.5 rounded-full bg-white/[0.08] hover:bg-[#ff6900] hover:text-black border border-white/15 hover:border-[#ff6900] backdrop-blur-xl font-body-md text-sm font-medium text-white tracking-wide transition-all shadow-[0_8px_32px_rgba(0,0,0,0.5)]" href="contact.html">
+    Get in touch
+  </a>
+</header>
+
+<!-- Minimal Quick Nav Dropdown Overlay -->
+<div class="fixed inset-x-6 top-24 z-50 max-w-sm mx-auto hidden bg-[#0c0c0f]/95 border border-white/15 backdrop-blur-2xl rounded-2xl p-6 shadow-2xl transition-all pointer-events-auto" id="quick-nav-modal">
+  <div class="flex items-center justify-between pb-3 border-b border-white/10 mb-4 font-label-mono-sm text-xs text-secondary">
+    <span>SYSTEM DIRECTORY</span>
+    <button aria-label="Close menu" class="text-white hover:text-[#ff6900] transition-colors text-base leading-none p-1" onclick="document.getElementById('quick-nav-modal').classList.add('hidden')">✕</button>
+  </div>
+  <nav class="flex flex-col gap-2.5 font-headline-md text-lg">
+    <a class="text-white hover:text-[#ff6900] transition-colors flex items-center justify-between py-1" href="index.html">
+      <span>Home</span> <span class="font-label-mono-sm text-xs text-secondary">01</span>
+    </a>
+    <a class="text-white hover:text-[#ff6900] transition-colors flex items-center justify-between py-1" href="about.html">
+      <span>About Us</span> <span class="font-label-mono-sm text-xs text-secondary">02</span>
+    </a>
+    <a class="text-[#ff6900] hover:text-white transition-colors flex items-center justify-between py-1 font-bold" href="services.html">
+      <span>Services</span> <span class="font-label-mono-sm text-xs text-[#ff6900] font-bold">03 // ACTIVE</span>
+    </a>
+    <a class="text-white hover:text-[#ff6900] transition-colors flex items-center justify-between py-1" href="work.html">
+      <span>Work</span> <span class="font-label-mono-sm text-xs text-secondary">04</span>
+    </a>
+    <a class="text-white hover:text-[#ff6900] transition-colors flex items-center justify-between py-1" href="contact.html">
+      <span>Contact</span> <span class="font-label-mono-sm text-xs text-secondary">05</span>
+    </a>
+  </nav>
+</div>
+
+<!-- ============================================================ -->
+<!-- SERVICE DETAIL CONTENT                                       -->
+<!-- ============================================================ -->
+<main class="flex-1 pt-32 pb-24 px-6 md:px-12 relative">
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[320px] bg-[#ff6900]/[0.06] blur-[120px] rounded-full pointer-events-none"></div>
+
+  <div class="max-w-6xl mx-auto relative z-10">
+    <!-- Breadcrumb -->
+    <div class="flex flex-wrap items-center gap-2 font-label-mono-sm text-xs uppercase tracking-wider text-[#888] mb-8">
+      <a href="index.html" class="hover:text-white transition-colors">Home</a>
+      <span>/</span>
+      <a href="services.html" class="hover:text-[#ff6900] transition-colors">Services</a>
+      <span>/</span>
+      <span id="svc-breadcrumb" class="text-[#ff6900]">Service Details</span>
+    </div>
+
+    <!-- Main Detail Card Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Overview & Deliverables -->
+      <div class="lg:col-span-8 space-y-8">
+        <div class="p-8 md:p-10 bg-[#0a0a0c] border border-[#1a1a1f] rounded-2xl">
+          <div class="flex items-center justify-between pb-4 border-b border-[#1a1a1f] mb-6">
+            <span id="svc-index" class="font-label-code text-xs text-[#ff6900] font-bold">01 // SERVICE SPECIFICATION</span>
+            <span id="svc-tag" class="font-label-mono-sm text-[11px] text-[#666] uppercase tracking-widest">WEB_APP</span>
+          </div>
+
+          <h1 id="svc-title" class="font-display-xl text-3xl sm:text-4xl md:text-5xl font-black text-white uppercase leading-[1.08] mb-5">
+            Website &amp; Web Application Development
+          </h1>
+
+          <p id="svc-summary" class="font-body-lg text-base sm:text-lg text-[#b0afb2] leading-relaxed mb-6">
+            High-performance reactive frontends, headless architectures, microservices.
+          </p>
+
+          <p id="svc-overview" class="font-body-md text-sm sm:text-base text-[#888] leading-relaxed">
+            We engineer modern, responsive websites and web applications built for speed, reliability, and conversion.
+          </p>
+        </div>
+
+        <!-- Scope & Deliverables -->
+        <div class="p-8 md:p-10 bg-[#0a0a0c] border border-[#1a1a1f] rounded-2xl">
+          <div class="flex items-center gap-2 mb-6">
+            <span class="w-2 h-2 rounded-full bg-[#ff6900]"></span>
+            <h2 class="font-headline-md text-xl sm:text-2xl font-bold text-white uppercase">Key Capabilities &amp; Deliverables</h2>
+          </div>
+          <ul id="svc-deliverables" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+      </div>
+
+      <!-- Right: Pricing Card & Actions -->
+      <aside class="lg:col-span-4 lg:sticky lg:top-28 space-y-6">
+        <div class="p-8 bg-[#0a0a0c] border border-[#ff6900]/35 rounded-2xl shadow-[0_24px_60px_-20px_rgba(255,105,0,0.18)]">
+          <span class="inline-block font-label-mono-sm text-[10px] uppercase tracking-[0.2em] text-[#999] mb-1">Starting At</span>
+          <div class="flex items-baseline gap-2 mb-2">
+            <span id="svc-price" class="font-display-xl text-4xl sm:text-5xl font-black text-white tracking-tight">$199</span>
+            <span id="svc-period" class="font-body-md text-sm text-[#888] font-medium">USD</span>
+          </div>
+
+          <p class="font-body-md text-xs text-[#888] leading-relaxed pb-6 mb-6 border-b border-[#1a1a1f]">
+            Final pricing depends on project requirements and scope.
+          </p>
+
+          <div class="flex flex-col gap-3">
+            <a id="svc-quote-btn" href="contact.html?service=Website%20%26%20Web%20Application%20Development"
+               class="w-full py-3.5 px-5 rounded-lg bg-[#ff6900] hover:bg-white text-black font-label-code text-xs font-bold uppercase tracking-wider text-center transition-all flex items-center justify-center gap-2 shadow-[0_8px_24px_-6px_rgba(255,105,0,0.45)]">
+              <span>Request a Quote</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </a>
+
+            <a href="contact.html#project-inquiry"
+               class="w-full py-3.5 px-5 rounded-lg bg-white/[0.04] hover:bg-white/[0.1] border border-white/15 hover:border-white/40 text-white font-label-code text-xs font-bold uppercase tracking-wider text-center transition-all">
+              Get Started
+            </a>
+
+            <a href="services.html"
+               class="w-full py-3 px-5 rounded-lg border border-[#1a1a1f] hover:border-[#ff6900]/50 text-[#999] hover:text-white font-label-mono-sm text-[11px] uppercase tracking-wider text-center transition-all">
+              ← Back to All Services
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Switch Between Services -->
+    <div class="mt-14 pt-10 border-t border-[#1a1a1f]">
+      <span class="font-label-code text-xs uppercase tracking-widest text-[#ff6900] block mb-4">// EXPLORE OTHER SERVICES</span>
+      <div id="svc-switcher" class="flex flex-wrap gap-2.5"></div>
+    </div>
+  </div>
+</main>
+
+<!-- GLOBAL FOOTER -->
+<footer class="relative z-10 w-full bg-[#08080a] py-12 border-t border-[#1f1f1f]">
+  <div class="w-full px-6 md:px-12 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+    <span class="font-label-mono-sm text-[11px] text-[#777]">© 2025 ABEN TECHNOLOGIES. ALL RIGHTS RESERVED.</span>
+    <div class="flex items-center gap-6 font-label-mono-sm text-xs text-[#888]">
+      <a href="services.html" class="hover:text-[#ff6900] transition-colors">All Services</a>
+      <a href="contact.html" class="hover:text-[#ff6900] transition-colors">Contact</a>
+      <a href="mailto:abentechnologies@gmail.com" class="hover:text-white transition-colors">abentechnologies@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const SERVICES = [
+    {
+      slug: 'website-web-application-development',
+      num: '01',
+      tag: 'WEB_APP',
+      title: 'Website & Web Application Development',
+      contactValue: 'Website & Web Application Development',
+      price: '$199',
+      period: 'USD • Starting Estimate',
+      summary: 'High-performance reactive frontends, headless architectures, microservices.',
+      overview: 'From company websites to interactive web applications, ABEN Technologies builds fast, responsive, and SEO-ready web systems tailored to your business workflow and audience.',
+      deliverables: [
+        'Responsive desktop, tablet & mobile UI architecture',
+        'High-speed frontend & clean backend integration',
+        'Technical SEO metadata, canonical & sitemap setup',
+        'Contact forms, API endpoints & deployment readiness',
+        'Performance optimization & cross-browser testing',
+        'Secure production launch & handover documentation'
+      ]
+    },
+    {
+      slug: 'ios-android-mobile-applications',
+      num: '02',
+      tag: 'MOB_ECO',
+      title: 'iOS & Android Mobile Applications',
+      contactValue: 'iOS & Android Mobile Applications',
+      price: '$499',
+      period: 'USD • Starting Estimate',
+      summary: 'Cross-platform and native ecosystems with instantaneous runtime response.',
+      overview: 'We design and engineer reliable mobile applications for both iOS and Android platforms with smooth navigation, clean API synchronization, and store-ready builds.',
+      deliverables: [
+        'iOS & Android cross-platform or native build',
+        'Clean mobile UI/UX & responsive screen adaptation',
+        'Authentication, user profiles & API connectivity',
+        'Push notification & real-time data support',
+        'App Store & Google Play deployment preparation',
+        'End-to-end device testing & crash verification'
+      ]
+    },
+    {
+      slug: 'saas-paas-development',
+      num: '03',
+      tag: 'SAAS_PAAS',
+      title: 'SaaS & PaaS Development',
+      contactValue: 'SaaS & PaaS Development',
+      price: '$999',
+      period: 'USD • Starting Estimate',
+      summary: 'Multi-tenant platforms, automated subscription pipelines, secure API gateways.',
+      overview: 'We build scalable software-as-a-service and platform-as-a-service products featuring multi-tenant isolation, subscription billing pipelines, and structured admin dashboards.',
+      deliverables: [
+        'Multi-tenant architecture & role-based access control',
+        'Subscription billing & webhook integration',
+        'Customer dashboard & admin analytics panel',
+        'REST/GraphQL APIs & secure authentication',
+        'Cloud database design & automated backups',
+        'Scalable production deployment architecture'
+      ]
+    },
+    {
+      slug: 'ai-chatbots',
+      num: '04',
+      tag: 'AI_BOTS',
+      title: 'AI Chatbots',
+      contactValue: 'AI Chatbots',
+      price: '$149',
+      period: 'USD • Starting Estimate',
+      summary: 'Trained conversational agents integrated directly into customer workflows.',
+      overview: 'Deploy intelligent conversational assistants trained on your documentation, FAQs, and business logic to handle customer support, lead qualification, and instant inquiries 24/7.',
+      deliverables: [
+        'Custom knowledge-base & FAQ training integration',
+        'Website widget or messaging channel deployment',
+        'Lead capture & CRM/email notification routing',
+        'Context-aware fallback & human handoff rules',
+        'Fast response latency & prompt guardrails',
+        'Usage testing & conversation flow refinement'
+      ]
+    },
+    {
+      slug: 'ai-automation',
+      num: '05',
+      tag: 'AI_AUTO',
+      title: 'AI Automation',
+      contactValue: 'AI Automation',
+      price: '$199',
+      period: 'USD • Starting Estimate',
+      summary: 'Autonomous data pipelines, document comprehension, automated CRM operations.',
+      overview: 'Eliminate repetitive manual tasks with tailored AI automation pipelines connecting your forms, emails, documents, and CRM/ERP systems seamlessly.',
+      deliverables: [
+        'Automated data ingestion & document parsing workflows',
+        'CRM, email & spreadsheet synchronization',
+        'LLM synthesis, classification & routing logic',
+        'Error handling & execution logging alerts',
+        'Secure API & webhook integration',
+        'Workflow testing & operational handover'
+      ]
+    },
+    {
+      slug: 'custom-software-development',
+      num: '06',
+      tag: 'CUSTOM_ENG',
+      title: 'Custom Software Development',
+      contactValue: 'Custom Software Development',
+      price: '$499',
+      period: 'USD • Starting Estimate',
+      summary: 'Tailored enterprise computational tools and proprietary backend engines.',
+      overview: 'Bespoke software engineered around your exact operational rules, internal tools, inventory/ERP workflows, or specialized computational pipelines.',
+      deliverables: [
+        'Custom system architecture & technical scoping',
+        'Proprietary backend logic & database schema',
+        'Role-based internal dashboards & reporting tools',
+        'Third-party system & legacy API integrations',
+        'Automated testing & security hardening',
+        'Full source code ownership & deployment'
+      ]
+    },
+    {
+      slug: 'meta-advertising',
+      num: '07',
+      tag: 'META_ADS',
+      title: 'Meta Advertising',
+      contactValue: 'Meta Advertising',
+      price: '$99',
+      period: 'USD / month • Starting Estimate',
+      summary: 'Algorithmic audience profiling, dynamic creative tests, conversion funnel engineering.',
+      overview: 'Structured Facebook and Instagram ad campaign management built around audience targeting, creative testing, pixel conversion tracking, and measurable ROI.',
+      deliverables: [
+        'Meta Pixel & Conversion API event verification',
+        'Full-funnel audience research & segmentation',
+        'Ad campaign structure & creative testing setup',
+        'Retargeting & lookalike audience configuration',
+        'Ongoing bid/budget pacing & optimization',
+        'Clear monthly performance & ROAS reporting'
+      ]
+    },
+    {
+      slug: 'google-advertising',
+      num: '08',
+      tag: 'GOOG_ADS',
+      title: 'Google Advertising',
+      contactValue: 'Google Advertising',
+      price: '$99',
+      period: 'USD / month • Starting Estimate',
+      summary: 'High-intent search capture, Performance Max scaling, ROI data telemetry.',
+      overview: 'Capture high-intent buyers actively searching for your services through structured Google Search and Performance Max campaigns with accurate conversion tracking.',
+      deliverables: [
+        'High-intent keyword research & negative keyword lists',
+        'Search & Performance Max campaign architecture',
+        'Google Tag Manager & conversion tracking setup',
+        'Ad copywriting, extensions & landing page alignment',
+        'Continuous CPC/CPA monitoring & bid optimization',
+        'Transparent monthly ROI & lead telemetry summary'
+      ]
+    },
+    {
+      slug: 'website-maintenance',
+      num: '09',
+      tag: 'MAINT_OPS',
+      title: 'Website Maintenance & Support',
+      contactValue: 'Website Maintenance & Support',
+      price: '$49',
+      period: 'USD / month • Starting Estimate',
+      summary: 'Continuous website monitoring, security updates, performance optimization, bug fixes, and technical support.',
+      overview: 'Keep your website fast, secure, and always online with proactive uptime checks, dependency updates, automated backups, bug resolution, and ongoing technical support.',
+      deliverables: [
+        '24/7 uptime monitoring & incident response',
+        'Regular security patches & dependency updates',
+        'Automated scheduled backups & recovery readiness',
+        'Bug fixes, layout checks & content updates',
+        'Speed & Core Web Vitals health monitoring',
+        'Direct technical support desk access'
+      ]
+    },
+    {
+      slug: 'seo-services',
+      num: '10',
+      tag: 'SEO_GROWTH',
+      title: 'Search Engine Optimization (SEO)',
+      contactValue: 'Search Engine Optimization (SEO)',
+      price: '$149',
+      period: 'USD / month • Starting Estimate',
+      summary: 'Technical SEO, keyword strategy, on-page optimization, and organic search growth.',
+      overview: 'Improve your organic search visibility with clean technical foundations, structured schema markup, targeted keyword optimization, and Google Search Console indexing.',
+      deliverables: [
+        'Technical SEO audit, sitemap & robots optimization',
+        'Unique title tags, meta descriptions & canonicals',
+        'Structured data (JSON-LD) implementation',
+        'Keyword research & on-page content alignment',
+        'Google Search Console indexing & crawl diagnostics',
+        'Monthly organic traffic & ranking progress report'
+      ]
+    }
+  ];
+
+  const params = new URLSearchParams(window.location.search);
+  const requested = (params.get('service') || '').trim().toLowerCase();
+
+  const current = SERVICES.find(s =>
+    s.slug === requested ||
+    s.title.toLowerCase() === requested ||
+    s.contactValue.toLowerCase() === requested
+  ) || SERVICES[0];
+
+  document.title = current.title + ' | ABEN Technologies';
+  document.getElementById('svc-breadcrumb').textContent = current.title;
+  document.getElementById('svc-index').textContent = current.num + ' // SERVICE SPECIFICATION';
+  document.getElementById('svc-tag').textContent = current.tag;
+  document.getElementById('svc-title').textContent = current.title;
+  document.getElementById('svc-summary').textContent = current.summary;
+  document.getElementById('svc-overview').textContent = current.overview;
+  document.getElementById('svc-price').textContent = current.price;
+  document.getElementById('svc-period').textContent = current.period;
+  document.getElementById('svc-quote-btn').href = 'contact.html?service=' + encodeURIComponent(current.contactValue);
+
+  const deliverablesEl = document.getElementById('svc-deliverables');
+  deliverablesEl.innerHTML = current.deliverables.map(item => `
+    <li class="flex items-start gap-3 p-3.5 rounded-xl bg-[#0e0e12] border border-[#1a1a1f]">
+      <span class="material-symbols-outlined text-[#ff6900] text-lg shrink-0 mt-0.5">check_circle</span>
+      <span class="font-body-md text-sm text-[#d4d4d8] leading-snug">${item}</span>
+    </li>
+  `).join('');
+
+  const switcherEl = document.getElementById('svc-switcher');
+  switcherEl.innerHTML = SERVICES.map(s => {
+    const active = s.slug === current.slug;
+    return `
+      <a href="service-detail.html?service=${encodeURIComponent(s.slug)}"
+         class="px-3.5 py-2 rounded-lg font-label-mono-sm text-[11px] uppercase tracking-wider border transition-all ${
+           active
+             ? 'bg-[#ff6900] border-[#ff6900] text-black font-bold'
+             : 'bg-[#0a0a0c] border-[#1f1f24] text-[#999] hover:border-[#ff6900]/60 hover:text-white'
+         }">
+        ${s.num}. ${s.title}
+      </a>
+    `;
+  }).join('');
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      const m = document.getElementById('quick-nav-modal');
+      if (m && !m.classList.contains('hidden')) m.classList.add('hidden');
+    }
+  });
+})();
+</script>
+</body>
+</html>
